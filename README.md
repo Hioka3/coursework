@@ -11,3 +11,13 @@
 Файлы проекта: `index.html` — разметка, `styles.css` — оформление, `app.js` — логика.
 
 Заявки, календарь, клиенты и сотрудники работают в браузере. Данные хранятся в localStorage конкретного браузера. Для совместной работы нескольких пользователей нужна серверная часть.
+
+![Главный экран](пsonich67/coursework/Screenshot_1.png)
+
+![Заявки](sonich67/coursework/Screenshot_2.png)
+
+![Календарь](sonich67/coursework/Screenshot_3.png)
+
+![Клиенты](sonich67/coursework/Screenshot_4.png)
+
+![Команда](sonich67/coursework/Screenshot_5.png)
